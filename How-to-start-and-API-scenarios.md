@@ -4,6 +4,9 @@ To start this application you need to start docker compose by command:
 
 `docker-compose up`
 
+
+# API scenarios  
+
 ## User registration
 First user needs to register himself.
 
