@@ -10,7 +10,9 @@ To start this application you need to start docker compose by command:
 ## User registration
 First user needs to register himself.
 
-`curl -i -X POST  -H "Content-Type: application/json" -d '{"name": string, "phone_number": string}' 127.0.0.1:8000/user/registration`
+```
+curl -i -X POST  -H "Content-Type: application/json" -d '{"name": string, "phone_number": string}' 127.0.0.1:8000/user/registration
+```
 
 You should pass JSON in the following format
 
@@ -23,7 +25,9 @@ You should pass JSON in the following format
 
 ## Subscribe to product
 
-`curl -i -X POST  -H "Content-Type: application/json" -d '{"phone_number": string, "url": string}' 127.0.0.1:8000/subscription/subscribe_to_product`
+```
+curl -i -X POST  -H "Content-Type: application/json" -d '{"phone_number": string, "url": string}' 127.0.0.1:8000/subscription/subscribe_to_product
+```
 
 You should pass JSON in the following format
 
@@ -36,7 +40,9 @@ You should pass JSON in the following format
 
 ## Unsubscribe
 
-`curl -i -X POST  -H "Content-Type: application/json" -d '{"product_id": int, "user_id": int}' 127.0.0.1:8000/subscription/unsubscribe_product`
+```
+curl -i -X POST  -H "Content-Type: application/json" -d '{"product_id": int, "user_id": int}' 127.0.0.1:8000/subscription/unsubscribe_product
+```
 
 You should pass JSON in the following format
 
@@ -49,7 +55,9 @@ You should pass JSON in the following format
 
 ## Show all information about all subscribed products
 
-`curl -i -X POST  -H "Content-Type: application/json" -d '{"phone_number": "string"}' 127.0.0.1:8000/subscription/all_subscribed_products_with_details`
+```
+curl -i -X POST  -H "Content-Type: application/json" -d '{"phone_number": "string"}' 127.0.0.1:8000/subscription/all_subscribed_products_with_details
+```
 
 You should pass JSON in the following format
 
@@ -61,7 +69,9 @@ You should pass JSON in the following format
 
 ## Show id of the subscribed products
 
-`curl -i -X POST  -H "Content-Type: application/json" -d '{"phone_number": "string"}' 127.0.0.1:8000/subscription/all_subscribed_products_without_details`
+```
+curl -i -X POST  -H "Content-Type: application/json" -d '{"phone_number": "string"}' 127.0.0.1:8000/subscription/all_subscribed_products_without_details
+```
 
 You should pass JSON in the following format
 
@@ -73,7 +83,9 @@ You should pass JSON in the following format
 
 ## Delete user
 
-`curl -i -X POST  -H "Content-Type: application/json" -d '{"user_id": int}' 127.0.0.1:8000/user/delete_user`
+```
+curl -i -X POST  -H "Content-Type: application/json" -d '{"user_id": int}' 127.0.0.1:8000/user/delete_user
+```
 
 You should pass JSON in the following format
 
