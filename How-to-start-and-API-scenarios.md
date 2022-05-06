@@ -8,7 +8,6 @@ To start this application you need to start docker compose by command:
 # API scenarios  
 
 ## User registration
-First user needs to register himself.
 
 ```
 curl -i -X POST  -H "Content-Type: application/json" -d '{"name": string, "phone_number": string}' 127.0.0.1:8000/user/registration
